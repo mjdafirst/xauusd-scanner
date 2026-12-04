@@ -1,9 +1,9 @@
 {
   "last_alert_direction": "LONG",
-  "last_alert_time": "2026-12-04 09",
+  "last_alert_time": "2026-12-04 18",
   "broker_trades": {
-    "853f44f55c373b7e266cf09cd97061b2cc4dbd5b966f02fde8888844863bb290:616": {
-      "trade_id": "616",
+    "853f44f55c373b7e266cf09cd97061b2cc4dbd5b966f02fde8888844863bb290:622": {
+      "trade_id": "622",
       "scope": "853f44f55c373b7e266cf09cd97061b2cc4dbd5b966f02fde8888844863bb290",
       "direction": "LONG",
       "model": "Model 4 (Sweep + MSS + BB)"
